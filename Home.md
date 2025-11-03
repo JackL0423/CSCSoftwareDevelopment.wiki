@@ -2,12 +2,16 @@ Welcome to the GlobalFlavors wiki!
 ![alt](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/GlobalFlavorsLogo.png)
 
 # Overview
-Project name:
+**Project name:** GlobalFlavors
 
-Purpose: Provide a high-level overview of the project, including its goals and objectives.
+**Purpose:** Provide a high-level overview of the project, including its goals and objectives.
 
-Brief description:
+**Description:**
 
-Main features:
+**Main features:**
 
-Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+**Technologies:** 
+- Flutterflow
+- Firebase
+- Firestore
+- Dart
