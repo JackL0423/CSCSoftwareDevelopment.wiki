@@ -4,7 +4,7 @@ Welcome to the GlobalFlavors wiki!
 # Overview
 **Project name:** GlobalFlavors
 
-**Purpose:** GlobalFlavors aims to cut down the amount of time users spend looking for recipes. We aim to do this by incorporating AI into our app to perform different tasks, including describing recipes to users or making relevant recommendations based on user-described preferences.
+**Purpose:** We aim to cut down the amount of time users spend looking for recipes. We accomplish this by incorporating AI into our app to perform different tasks, including describing recipes to users or making relevant recommendations based on user-described preferences.
 
 **Description:** GlobalFlavors is an app that helps users find delicious, authentic recipes, fitting their preferences from countries around the globe.
 
