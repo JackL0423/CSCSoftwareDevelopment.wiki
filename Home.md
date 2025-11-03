@@ -14,7 +14,6 @@ Welcome to the GlobalFlavors wiki!
 - AI recommended recipes
 
 **Technologies:** 
-- Flutterflow
-- Firebase
-- Firestore
-- Dart
+- Flutterflow (Frontend / UI)
+- Firebase (Backend user authentication / analytics)
+- Firestore (Backend storage of user information)
