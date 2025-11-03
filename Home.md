@@ -1,4 +1,5 @@
-Welcome to the CSCSoftwareDevelopment wiki!
+Welcome to the GlobalFlavors wiki!
+![alt](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/GlobalFlavorsLogo.png)
 
 # Overview
 Project name:
