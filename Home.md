@@ -12,8 +12,10 @@ Welcome to the GlobalFlavors wiki!
 - Custom user created tags to filter recipes
 - AI generated recipe descriptions
 - AI recommended recipes
+- AI assisted grocery list generation
 
 **Technologies:** 
 - Flutterflow (Frontend / UI)
 - Firebase (Backend user authentication / analytics)
 - Firestore (Backend storage of user information)
+- OpenAI (Recipe JSON generation)
