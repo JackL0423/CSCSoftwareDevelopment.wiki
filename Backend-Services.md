@@ -1,15 +1,28 @@
-Purpose: Detail the configuration and usage of various services integrated into the app.
+This section describes the backend services used in our app including authentication, storage, metrics, and analytics.
 
-Authentication. Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations
+# Authentication Methods
+- Email/Password
+- Google
+- Apple
 
-Cloud Functions.  Overview of Cloud Functions used, their triggers, code, code documentation, and deployment
+# Cloud Functions
+- dailyRecipeUpdate
+- fetchAndNormalizeRecipes
+- daily-recipe-pipeline
+- getRetentionTrend
+- calculateD7RetentionManual
+- getD7RetentionMetrics
+- calculateD7Retention
+- onUserDeleted
 
-Database Security. Describe database security rules and how/where they are set.
+# Database Security
+Database rules for Firebase are set through Flutterflow
 
-Metrics/Analytics.  Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
+# Metrics/Analytics
+Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
 
-A/B Testing. Describe any A/B tests you have set up including what is being tested and the metrics used to evaluate.
+# A/B Testing
+Describe any A/B tests you have set up including what is being tested and the metrics used to evaluate.
 
-Remote Configuration. If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
-
-List and describe any other services you used (e.g. Firebase messaging)
+# Remote Configuration
+If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
