@@ -1,6 +1,9 @@
 Welcome to the GlobalFlavors wiki!
 ![alt](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/GlobalFlavorsLogo.png)
 
+# Table of Contents
+- 
+
 # Overview
 **Project name:** GlobalFlavors
 
@@ -9,13 +12,13 @@ Welcome to the GlobalFlavors wiki!
 **Description:** GlobalFlavors is an app that helps users find delicious, authentic recipes, fitting their preferences from countries around the globe.
 
 **Main features:** 
-- Custom user created tags to filter recipes
-- AI generated recipe descriptions
-- AI recommended recipes
+- Custom user created tags to define user preferences
+- Recipe created by chefs, streamlined by AI
+- AI recommended recipes based on user preferences
 - AI assisted grocery list generation
 
 **Technologies:** 
 - Flutterflow (Frontend / UI)
 - Firebase (Backend user authentication / analytics)
 - Firestore (Backend storage of user information)
-- OpenAI (Recipe JSON generation)
+- OpenAI (Recipe JSON generation, image generation)
