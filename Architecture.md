@@ -1,6 +1,7 @@
-Purpose: Detail the structure and components of the app, both frontend and backend.
+This section describes the architecture of the frontend and backend for our app GlobalFlavors. It shows and explains the available routes each user can take while using the app.
 
-Architecture Diagram. Visual representation of the system architecture, showing the interaction between different components.
+**Architecture Diagram**
+
 
 Frontend Architecture. Overview of the frontend structure, major components, and libraries used.
 
