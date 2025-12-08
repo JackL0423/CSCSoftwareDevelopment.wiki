@@ -1,9 +1,13 @@
 This page documents all APIs endpoints in use and their purpose and function within our app.
 
 # API Endpoint
-- OpenAI - Image Generation for profile pictures, and Language model for recipe formatting
-- MealDB - Recipe sourcing
-- Spoonacular - Recipe sourcing
+- OpenAI
+  - Image Generation API used to generate profile pictures
+  - Language model used to convert recipes to desired format
+- MealDB
+  - Used to source recipes to add into our app
+- Spoonacular
+  - Used to source recipes to add into our app
 
 # Request and Response Formats
 **OpenAI Image Gen POST** <br>
