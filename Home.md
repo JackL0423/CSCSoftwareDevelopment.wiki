@@ -2,7 +2,12 @@ Welcome to the GlobalFlavors wiki!
 ![alt](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/GlobalFlavorsLogo.png)
 
 # Table of Contents
-- 
+- [[API Documentation]]
+- [[Architecture]]
+- [[Backend Services]]
+- [[Database Schema]]
+- [[Metrics]]
+- [[UX Flow]]
 
 # Overview
 **Project name:** GlobalFlavors
