@@ -8,4 +8,5 @@ The first page users will encounter is the Sign Up / Login screen. Here, users w
 ![pic4](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/screens%20(4).jpg)
 ![pic5](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/screens%20(5).jpg)
 
-App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
+## App Screen Flow:
+![penmanship](https://github.com/JackL0423/CSCSoftwareDevelopment/blob/main/images/bogo.drawio.png)
