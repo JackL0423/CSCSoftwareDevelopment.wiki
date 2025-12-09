@@ -16,13 +16,23 @@ This section describes the backend services used in our app including authentica
 - onUserDeleted
 
 # Database Security
-Database rules for Firebase are set through Flutterflow
+Database rules for Firebase are set through Flutterflow.
 
 # Metrics/Analytics
-Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
+**Net Promoter Score**
+- To measure Net Promoter Score, we use an in-app survery asking users to rate this app from 1-10. This triggers the "nps_score" event, which will add user responses and find the average NPS to measure how satisfied users are.
+
+**Recipe Search Engagement**
+- To measure recipe search engagement, we created a custom Firebase Analytics event called "RecipeSearch". This tells us how many times users use the search function, which will give us an indicator of how much users are engaging with our app's main function. <br>
+
+**Searches Until Added to Cart**
+- To measure adoption, we will measure how many recipes are viewed before a user actually adds a recipe to their cart. To measure this metric, we use the Firebase event "RecipeView" which tells us how many times a user views recipes. <br>
+
+**Recipe Completion Rates**
+- To measure user retention, we can measure the recipe completion rate for users. A higher completion rate means they are returning to and using the app, while a lower metric indicates retention issues. For this, we use the Firebase event "RecipeCompletionRate". <br>
+
+**First Recipe Completion**
+- To measure task success, we will track when users scroll to the bottom of a recipe page. This will indicate that the user has actually completed the recipe, and has succeeded in a task. For this, we use the metric "scrollPercentage" to measure how much of the page the user has scrolled down.
 
 # A/B Testing
-Describe any A/B tests you have set up including what is being tested and the metrics used to evaluate.
-
-# Remote Configuration
-If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
+We have one A/B test using Remote Config, called "Search Text Test". This test changes the text within the search text field between the baseline, "Search", and the variant, "Find Recipes". We apply this test to 50% of users.
